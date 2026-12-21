@@ -281,4 +281,6 @@ powershell -ExecutionPolicy Bypass -File tools\build.ps1
 
 ## 📄 许可证
 
-本项目仅供个人学习和使用。
+本项目采用 [MITNC-1.0（MIT + NO CLAUDE License）](LICENSE) 发布，详见 [LICENSE](LICENSE)。
+
+Copyright (c) 2026 w-PiaoPiao
